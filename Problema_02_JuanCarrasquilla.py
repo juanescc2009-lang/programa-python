@@ -1,10 +1,3 @@
-"""
-Fase 5 - Evaluación Final POA
-Curso: Fundamentos de Programación (213022)
-Problema 2: Gestión de menú de restaurante y cálculo de promoción.
-"""
-
-
 def calcular_precio_final(
     precio_base: float,
     categoria: str,
@@ -63,8 +56,7 @@ def procesar_menu(
 
 
 def main() -> None:
-    # Matriz con al menos 6 productos de diferentes categorías:
-    # [Nombre del producto, Categoría, Precio base]
+    
     menu_restaurante = [
         ["Bandeja de la Casa", "Platos fuertes", 32000],
         ["Lomo a la Plancha", "Platos fuertes", 42000],
